@@ -915,3 +915,19 @@ Every solved problem is another step toward becoming a stronger software develop
 <p align="center">
   Made with ❤️ and tea ☕ for the DSA journey.
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+<!---LeetCode Topics End-->
