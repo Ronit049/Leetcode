@@ -922,6 +922,7 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1260-shift-2d-grid](https://github.com/Ronit049/Leetcode/tree/master/1260-shift-2d-grid) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Stack
 |  |
@@ -941,4 +942,12 @@ Every solved problem is another step toward becoming a stronger software develop
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+## Matrix
+|  |
+| ------- |
+| [1260-shift-2d-grid](https://github.com/Ronit049/Leetcode/tree/master/1260-shift-2d-grid) |
+## Simulation
+|  |
+| ------- |
+| [1260-shift-2d-grid](https://github.com/Ronit049/Leetcode/tree/master/1260-shift-2d-grid) |
 <!---LeetCode Topics End-->
