@@ -921,6 +921,7 @@ Every solved problem is another step toward becoming a stronger software develop
 ## Array
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Stack
 |  |
@@ -933,9 +934,11 @@ Every solved problem is another step toward becoming a stronger software develop
 ## Math
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
