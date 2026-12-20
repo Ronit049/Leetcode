@@ -954,5 +954,6 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [1693-daily-leads-and-partners](https://github.com/Ronit049/Leetcode/tree/master/1693-daily-leads-and-partners) |
+| [1795-rearrange-products-table](https://github.com/Ronit049/Leetcode/tree/master/1795-rearrange-products-table) |
 | [3421-find-students-who-improved](https://github.com/Ronit049/Leetcode/tree/master/3421-find-students-who-improved) |
 <!---LeetCode Topics End-->
