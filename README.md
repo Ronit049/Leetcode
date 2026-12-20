@@ -930,4 +930,12 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Math
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+## Sorting
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
