@@ -942,6 +942,7 @@ Every solved problem is another step toward becoming a stronger software develop
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -956,4 +957,20 @@ Every solved problem is another step toward becoming a stronger software develop
 | [1693-daily-leads-and-partners](https://github.com/Ronit049/Leetcode/tree/master/1693-daily-leads-and-partners) |
 | [1795-rearrange-products-table](https://github.com/Ronit049/Leetcode/tree/master/1795-rearrange-products-table) |
 | [3421-find-students-who-improved](https://github.com/Ronit049/Leetcode/tree/master/3421-find-students-who-improved) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## String
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
