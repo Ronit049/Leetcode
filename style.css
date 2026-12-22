@@ -41,3 +41,9 @@ h2{font-size:clamp(40px,5vw,70px);line-height:1;letter-spacing:-3px}
 footer{border-top:1px solid var(--line);padding:28px 6vw;display:flex;justify-content:space-between;color:#555;font-size:11px;max-width:1500px;margin:auto}
 @media(max-width:850px){.nav{padding:0 5vw}.nav-links{display:none}.hero{grid-template-columns:1fr;padding-top:70px}.hero-card{max-width:650px}.mini-stats{gap:25px}.about-grid,.skills-grid{grid-template-columns:1fr;gap:45px}.project-grid{grid-template-columns:1fr}.project.featured{grid-column:auto}.section-heading{display:block}.section-heading .text-link{display:inline-block;margin-top:20px}.experience-row{grid-template-columns:70px 1fr}.kind{display:none}.contact-box{padding:45px 28px}}
 @media(max-width:500px){h1{letter-spacing:-2.5px}.hero{padding-left:5vw;padding-right:5vw}.section{padding:90px 5vw}.mini-stats{display:grid;grid-template-columns:1fr 1fr}.mini-stats div:last-child{grid-column:span 2}.project{padding:27px;min-height:300px}.project.featured{min-height:340px}footer{padding:25px 5vw;gap:20px;flex-direction:column}}
+
+
+```
+1..100 | ForEach-Object { git commit --allow-empty -m "Practice commit $_" }
+git push
+```

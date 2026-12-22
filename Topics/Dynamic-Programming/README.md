@@ -19,3 +19,5 @@ Dynamic Programming solves problems by storing results of overlapping subproblem
 ### Practice
 
 Learn to identify overlapping subproblems and optimal substructure.
+1..100 | ForEach-Object { git commit --allow-empty -m "Practice commit $_" }
+git push
