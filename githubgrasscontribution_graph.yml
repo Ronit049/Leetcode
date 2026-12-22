@@ -1,0 +1,37 @@
+name: Generate Picture and Push to output branch
+
+on:
+    push:
+        branches:
+            - main
+    schedule:
+        - cron: '0 0 * * *' # any time you want
+    
+permissions:
+    contents: write
+
+jobs:
+    generate:
+        runs-on: ubuntu-24.04
+
+        steps:
+          - name: Checkout
+            uses: actions/checkout@v4
+
+          - name: Generate Picture
+            uses: nrysk/cgrass@v1.0.0
+            with:
+                github_username: github.com/Ronit049
+                github_token: ${{ secrets.GITHUB_TOKEN }}
+                output_path: output/output.png
+                command: "theme"
+                argument: "github"
+
+          - name: Push output image to output branch
+            uses: crazy-max/ghaction-github-pages@v4
+            with:
+                target_branch: output
+                build_dir: output
+                commit_message: "Generate Output Image"
+            env:
+                GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
