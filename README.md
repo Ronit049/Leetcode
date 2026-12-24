@@ -935,6 +935,7 @@ Every solved problem is another step toward becoming a stronger software develop
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ronit049/Leetcode/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
@@ -973,4 +974,8 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ronit049/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
