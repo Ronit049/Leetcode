@@ -47,3 +47,63 @@ footer{border-top:1px solid var(--line);padding:28px 6vw;display:flex;justify-co
 1..100 | ForEach-Object { git commit --allow-empty -m "Practice commit $_" }
 git push
 ```
+
+$d = Get-Date "2026-12-01"
+$end = Get-Date "2026-12-12"
+while ($d -le $end) {
+    $stamp = $d.ToString("yyyy-MM-dd") + "T12:00:00"
+    $env:GIT_AUTHOR_DATE = $stamp
+    $env:GIT_COMMITTER_DATE = $stamp
+    git commit --allow-empty -m "commit for $($d.ToString('yyyy-MM-dd'))"
+    $d = $d.AddDays(1)
+}
+Remove-Item Env:GIT_AUTHOR_DATE, Env:GIT_COMMITTER_DATE
+git push
+
+
+```issue
+
+
+1..100 | ForEach-Object {
+    gh issue create --title "Practice issue $_" --body "This is practice issue $_"
+    if ($LASTEXITCODE -ne 0) { Write-Warning "Stopped at issue $_"; break }
+    Start-Sleep -Seconds 3
+}
+
+```pull request
+
+
+$base = "main"   # change if your default branch is different
+
+foreach ($i in 1..100) {
+    $branch = "practice-pr-$i"
+
+    git switch -c $branch $base
+    if ($LASTEXITCODE -ne 0) { break }
+
+    Set-Content "practice-$i.txt" "Practice PR $i"
+    git add "practice-$i.txt"
+    git commit -m "Practice change $i"
+    git push -u origin $branch
+    if ($LASTEXITCODE -ne 0) { break }
+
+    gh pr create --base $base --head $branch --title "Practice PR $i" --body "Practice pull request $i"
+    if ($LASTEXITCODE -ne 0) { Write-Warning "Stopped at PR $i"; break }
+
+    Start-Sleep -Seconds 10
+}
+
+git switch $base
+
+```
+$date = "2026-12-15T12:00:00+05:30"   # change to the date you want
+
+$env:GIT_AUTHOR_DATE = $date
+$env:GIT_COMMITTER_DATE = $date
+
+1..100 | ForEach-Object { git commit --allow-empty -m "Practice commit $_" }
+
+# clear them, or later commits in this terminal keep the old date
+Remove-Item Env:GIT_AUTHOR_DATE, Env:GIT_COMMITTER_DATE
+
+git push
