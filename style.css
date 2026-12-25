@@ -75,7 +75,7 @@ git push
 
 $base = "main"   # change if your default branch is different
 
-foreach ($i in 1..100) {
+foreach ($i in 1..500) {
     $branch = "practice-pr-$i"
 
     git switch -c $branch $base
