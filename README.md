@@ -924,6 +924,7 @@ Every solved problem is another step toward becoming a stronger software develop
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/Ronit049/Leetcode/tree/master/1260-shift-2d-grid) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ronit049/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/Ronit049/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -945,6 +946,7 @@ Every solved problem is another step toward becoming a stronger software develop
 | [0628-maximum-product-of-three-numbers](https://github.com/Ronit049/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ronit049/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Ronit049/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -953,6 +955,7 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Ronit049/Leetcode/tree/master/1260-shift-2d-grid) |
+| [3842-toggle-light-bulbs](https://github.com/Ronit049/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Database
 |  |
 | ------- |
@@ -963,6 +966,7 @@ Every solved problem is another step toward becoming a stronger software develop
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ronit049/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Ronit049/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
